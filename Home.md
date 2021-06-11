@@ -2,7 +2,7 @@
 
 Apple’s programming language.
 
-The program of choice to write Swift is Xcode.
+The program of choice to write Swift is Xcode. 🛠📐
 
 ```Swift
 print(“Hello World”)
